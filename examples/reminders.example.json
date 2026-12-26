@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "reminders": [
+    {
+      "id": "a1b2c3d4",
+      "text": "喝一杯水",
+      "due": "2026-12-10T10:00:00",
+      "repeat": "daily",
+      "interval_min": 0,
+      "intensity": 2
+    },
+    {
+      "id": "e5f6a7b8",
+      "text": "起来活动一下肩膀",
+      "due": "2026-12-09T21:30:00",
+      "repeat": "none",
+      "interval_min": 0,
+      "intensity": 1
+    },
+    {
+      "id": "c9d0e1f2",
+      "text": "站起来走一走，看看远处",
+      "due": "2026-12-09T20:20:00",
+      "repeat": "interval",
+      "interval_min": 40,
+      "intensity": 3
+    }
+  ]
+}
